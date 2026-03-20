@@ -1,10 +1,10 @@
 # Hi there, I'm Michael 👋
 
 <div align="center">
-  <p><strong>A passionate Software Engineer specializing in Backend Architecture, Microservices, and Enterprise Systems.</strong></p>
+  <p><strong>A Full-Stack Software Engineer specializing in Enterprise Backends, Microservices, and Modern Web/Mobile Applications.</strong></p>
 </div>
 
-I thrive on solving complex domain problems, designing clean architectures, and building robust, scalable APIs. While my bread and butter is backend engineering with `.NET` and `C#`, I love connecting the dots by building scalable frontends and mobile apps to create complete, end-to-end ecosystems.
+I thrive on solving complex domain problems, designing clean architectures, and building robust, scalable APIs. While my bread and butter is backend engineering in `.NET` and `C#`, I love connecting the dots by building dynamic frontends and mobile apps to create complete, end-to-end ecosystems.
 
 ### 🛠️ Languages & Tools
 <p align="left">
@@ -21,13 +21,28 @@ I thrive on solving complex domain problems, designing clean architectures, and 
 
 ---
 
+## 💼 Industry Experience
+
+#### **Backend Developer | Systems Edge Solutions**
+*Real production-level backend engineering on an expansive enterprise system.*
+- Engineered robust, RESTful API designs and implementations across **6 core microservice modules** using `C#` and `.NET Core`.
+- Collaborated daily with cross-functional development teams to architect, build, and deploy a true microservices architecture to production.
+- Handled complex business logic, complex integrations, and inter-module service communication patterns. 
+
+#### **Data Annotation Specialist**
+*Real-world ML/AI Pipeline Exposure.*
+- Executed large-scale data labeling tasks essential for real-world artificial intelligence and machine learning pipelines.
+- Maintained rigorous consistency, accuracy, and strong attention to detail to ensure high-quality dataset generation.
+
+---
+
 ## 🚀 Featured Projects
 
 ### 🏢 Enterprise Entitlement & Beneficiary Platform
 *A massive enterprise-grade backend handling complex employee contributions, financial routing, and beneficiary reconciliations.*
 - **System Architecture**: Designed using **Clean Architecture** with strict Separation of Concerns (Repository + Service layers) and implemented **CQRS** patterns for complex domain transactions.
 - **Advanced Integrations**: Engineered inter-module communication using **RabbitMQ** event buses and integrated secure third-party identity solutions (e.g., Fayda Token Exchange APIs).
-- **Core Features**: Managed heavily relational PostgreSQL schemas (`RegisteredEmployee`, `ContributionDeclarations`), automated PDF bank order generation, and robust RESTful API design.
+- **Core Features**: Managed heavily relational PostgreSQL schemas (`RegisteredEmployee`, `ContributionDeclarations`), automated production-ready PDF bank order generation, and robust RESTful API design.
 - **Tech Stack**: `ASP.NET Core`, `C#`, `PostgreSQL`, `Entity Framework Core`, `RabbitMQ`
 
 ### 📚 Book Management Microservices Ecosystem
@@ -50,14 +65,6 @@ I thrive on solving complex domain problems, designing clean architectures, and 
 
 ---
 
-## 💼 Industry Experience
-
-#### **Data Annotation & AI Pipeline Exposure**
-- Worked hands-on with real-world AI/ML pipelines executing large-scale data labeling tasks.
-- Maintained rigorous consistency, accuracy, and attention to detail to ensure high-quality dataset generation for machine learning models.
-
----
-
 ## 📈 GitHub Activity
 
 <p align="center">
@@ -67,3 +74,4 @@ I thrive on solving complex domain problems, designing clean architectures, and 
 <p align="center">
   <i>Let's connect! I'm always open to discussing system architecture, robust backend engineering, or exciting new tech.</i>
 </p>
+
